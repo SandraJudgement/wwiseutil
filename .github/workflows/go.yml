@@ -29,13 +29,13 @@ jobs:
         go-version: 1.17
     
     # 缓存qt相关资源编译内容，很费时间的编译缓存一下不用下次编译了
-    - uses: actions/cache@v2
+    - uses: actions/cache@v4
       id: cache-qt-bindings-win
       with:
         path: ${{ github.workspace }}/src/github.com/therecipe
         key: cache-qt-bindings-win
     # 缓存qt binding相关的工具
-    - uses: actions/cache@v2
+    - uses: actions/cache@v4
       id: cache-qt-bindings-exe
       with:
         path: ${{ github.workspace }}/bin
