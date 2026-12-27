@@ -17,14 +17,14 @@ jobs:
     steps:
 
     # checkout, 项目存入src目录因为go编译需要的，GOPATH环境变量自动加入src目录名
-    - uses: actions/checkout@v2
+    - uses: actions/checkout@v4
       with:
         fetch-depth: 0
         path: ./src
 
     # 安装GO环境
     - name: Set up Go
-      uses: actions/setup-go@v2
+      uses: actions/setup-go@v4
       with:
         go-version: 1.17
     
