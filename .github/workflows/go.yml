@@ -73,11 +73,11 @@ jobs:
         
 
     - name: Upload build artifacts1
-      uses: actions/upload-artifact@v2
+      uses: actions/upload-artifact@v4
       with:
         path: src/cmd/cmd.exe
         
     # - name: Upload build artifacts2
-    #   uses: actions/upload-artifact@v2
+    #   uses: actions/upload-artifact@v4
     #   with:
     #     path: src/gui/deploy
