@@ -1,4 +1,4 @@
-# wwiseutil
+# wwiseutil 
 `wwiseutil` is a tool for manipulating Wwise SoundBank files (`.bnk` or `.nbnk`) and File Packages (`.pck` or `.npck`). It currently support the following features with both a GUI or command line tool:
 
 * __unpacking__: An input SoundBank or File Package can be unpacked, writing all of the embedded `.wem` files to a directory.
